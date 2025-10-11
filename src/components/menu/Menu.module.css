@@ -74,28 +74,10 @@ section {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
-/* .menu .menuFilters ul li {
-  padding: 12px 24px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  cursor: pointer;
-  border-radius: 40px;
-  background-color: transparent;
-  color: var(--secondary-color);
-  transition: all 0.3s ease;
-  position: relative;
-} */
-
 .menu .menuFilters .active:hover {
   color: var(--text-light);
   transform: translateY(-2px);
 }
-
-/* .menu .menuFilters ul li .filterActive {
-  background-color: var(--btn-color);
-  color: var(--secondary-color);
-  box-shadow: 0 4px 15px color-mix(in srgb, var(--btn-color), transparent 60%);
-} */
 
 .inActive {
   background-color: transparent;
@@ -129,7 +111,7 @@ section {
   .menu .menuFilters .active {
     padding: 8px 16px;
     font-size: 0.85rem;
-    background-color: var(--text-light);
+    background-color: var(--btn-color);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   }
 }

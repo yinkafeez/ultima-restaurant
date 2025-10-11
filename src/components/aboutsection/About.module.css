@@ -71,7 +71,7 @@ section,
 .about .aboutContent .fstItalic {
   font-size: 1.1rem;
   margin-bottom: 1.5rem;
-  color: color-mix(in srgb, var(--text-light), transparent 20%);
+  color: color-mix(in srgb, var(--secondary-color), transparent 20%);
 }
 
 .about .aboutContent .featureItem {
