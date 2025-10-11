@@ -1,0 +1,655 @@
+section {
+  color: var(--dark-bg);
+  background-color: var(--bg-color);
+  padding: 60px 0;
+  scroll-margin-top: 78px;
+  overflow: clip;
+  position: relative;
+}
+
+@media (max-width: 1199px) {
+  section {
+    scroll-margin-top: 60px;
+  }
+}
+
+.sectionTitle {
+  text-align: center;
+  padding: 30px 0;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.sectionTitle h2 {
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  padding-bottom: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.sectionTitle span {
+  position: absolute;
+  top: 4px;
+  color: color-mix(in srgb, var(--text-light), transparent 95%);
+  left: 0;
+  right: 0;
+  z-index: 1;
+  font-weight: 700;
+  font-size: 52px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.sectionTitle p {
+  margin-bottom: 0;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 575px) {
+  .sectionTitle h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .sectionTitle span {
+    font-size: 38px;
+  }
+}
+
+.menu .menuFilters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: var(--text-light);
+  border-radius: 50px;
+  padding: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* .menu .menuFilters ul li {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 40px;
+  background-color: transparent;
+  color: var(--secondary-color);
+  transition: all 0.3s ease;
+  position: relative;
+} */
+
+.menu .menuFilters .active:hover {
+  color: var(--text-light);
+  transform: translateY(-2px);
+}
+
+/* .menu .menuFilters ul li .filterActive {
+  background-color: var(--btn-color);
+  color: var(--secondary-color);
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--btn-color), transparent 60%);
+} */
+
+.inActive {
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: none;
+  border-radius: 18px;
+  align-items: center;
+  padding: 8px 18px;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.active {
+  background-color: var(--btn-color);
+  color: var(--text-light);
+  border: none;
+  border-radius: 18px;
+  align-items: center;
+  padding: 8px 18px;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .menu .menuFilters {
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  .menu .menuFilters .active {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    background-color: var(--text-light);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.menu .menuGrid .menuCard {
+  background-color: var(--text-light);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s ease;
+  height: 100%;
+  position: relative;
+}
+
+.menu .menuGrid .menuCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.menu .menuGrid .menuCard.featured {
+  border: 2px solid var(--btn-color);
+}
+
+.menu .menuGrid .menuCard.featured:before {
+  content: "Featured";
+  position: absolute;
+  top: 15px;
+  right: -30px;
+  background-color: var(--btn-color);
+  color: var(--text-light);
+  padding: 5px 40px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transform: rotate(45deg);
+  z-index: 5;
+}
+
+.menu .menuGrid .menuCard .menuCardImage {
+  position: relative;
+  overflow: hidden;
+  height: 250px;
+}
+
+.menu .menuGrid .menuCard .menuCardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu .menuGrid .menuCard .menuCardImage:hover img {
+  transform: scale(1.1);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeVegetarian {
+  background-color: color-mix(in srgb, green, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeVegan {
+  background-color: color-mix(in srgb, #228b22, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeGlutenFree {
+  background-color: color-mix(in srgb, #ffa500, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeSeafood {
+  background-color: color-mix(in srgb, #4682b4, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeChef {
+  background-color: color-mix(in srgb, #ffd700, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeSignature {
+  background-color: color-mix(in srgb, #8b008b, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeAlcoholic {
+  background-color: color-mix(in srgb, #dc143c, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .dietaryBadges .badgeFresh {
+  background-color: color-mix(in srgb, #32cd32, transparent 20%);
+  color: var(--text-light);
+}
+
+.menu .menuGrid .menuCard .menuCardImage .priceOverlay {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: var(--btn-color);
+  color: var(--text-light);
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menuCardContent {
+  padding: 24px;
+}
+
+.menuCardContent h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--secondary-color);
+}
+
+.menuCardContent p {
+  color: color-mix(in srgb, var(--secondary-color), transparent 25%);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.spiceLevel {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.spiceDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: color-mix(in srgb, var(--dark-bg), transparent 80%);
+  transition: background-color 0.3s;
+}
+.spiceDot.active {
+  background-color: var(--btn-color);
+}
+
+.menu .menuActions {
+  margin-top: 3rem;
+  padding: 24px;
+  background-color: var(--text-light);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.menu .menuActions .seasonalNotice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: color-mix(in srgb, var(--btn-color), transparent 20%);
+  font-size: 0.9rem;
+}
+
+.menu .menuActions .seasonalNotice i {
+  color: var(--btn-color);
+  font-size: 1.1rem;
+}
+
+.menu .menuActions .menuDownloadBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: var(--btn-color);
+  color: var(--text-light);
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--btn-color), transparent 60%);
+}
+
+.menu .menuActions .menuDownloadBtn:hover {
+  background-color: color-mix(in srgb, var(--btn-color), transparent 15%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--btn-color), transparent 40%);
+}
+
+.menu .menuActions .menuDownloadBtn i {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .menu .menuActions {
+    text-align: center;
+  }
+
+  .menu .menuActions .row > div {
+    margin-bottom: 1rem;
+  }
+}
+
+.menu .chefRecommendations {
+  margin-top: 4rem;
+}
+
+.menu .chefRecommendations .sectionHeader {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.menu .chefRecommendations .sectionHeader h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.menu .chefRecommendations .sectionHeader h3 i {
+  color: var(--btn-color);
+}
+
+.menu .chefRecommendations .sectionHeader p {
+  color: color-mix(in srgb, var(--text-light), transparent 30%);
+  font-size: 1.1rem;
+}
+
+.menu .chefRecommendations .recommendationCard {
+  background-color: var(--text-light);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  height: 100%;
+}
+
+.menu .chefRecommendations .recommendationCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.menu .chefRecommendations .recommendationCard .recommendation-image {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+}
+
+.menu .chefRecommendations .recommendationCard .recommendation-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu .chefRecommendations .recommendationCard .recommendation-image:hover img {
+  transform: scale(1.08);
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendation-image
+  .chef-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(
+    135deg,
+    var(--accent-color),
+    color-mix(in srgb, var(--btn-color), #ff6b6b 30%)
+  );
+  color: var(--text-light);
+  padding: 8px 16px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendation-image
+  .chef-badge
+  i {
+  font-size: 1rem;
+}
+
+.menu .chefRecommendations .recommendationCard .recommendationContent {
+  padding: 30px;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-header
+  h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-light);
+  flex: 1;
+  margin-right: 15px;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-header
+  .recommendation-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--btn-color);
+  white-space: nowrap;
+}
+
+.menu .chefRecommendations .recommendationCard .recommendationContent p {
+  color: color-mix(in srgb, var(--text-light), transparent 25%);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .serving-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: color-mix(in srgb, var(--text-light), transparent 30%);
+  font-size: 0.85rem;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .serving-info
+  i {
+  color: var(--btn-color);
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info {
+  display: flex;
+  gap: 6px;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info
+  .mini-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info
+  .mini-badge.gluten-free {
+  background-color: color-mix(in srgb, #ffa500, transparent 85%);
+  color: #ffa500;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info
+  .mini-badge.dairy-free {
+  background-color: color-mix(in srgb, #32cd32, transparent 85%);
+  color: #32cd32;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info
+  .mini-badge.seafood {
+  background-color: color-mix(in srgb, #4682b4, transparent 85%);
+  color: #4682b4;
+}
+
+.menu
+  .chefRecommendations
+  .recommendationCard
+  .recommendationContent
+  .recommendation-details
+  .dietary-info
+  .mini-badge.premium {
+  background-color: color-mix(in srgb, #ffd700, transparent 85%);
+  color: #b8860b;
+}
+
+@media (max-width: 1200px) {
+  .menu .menuGrid .menuCard .menuCardContent {
+    padding: 20px;
+  }
+
+  .menu .menuGrid .menuCard .menuCardContent h4 {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu .chefRecommendations .sectionHeader h3 {
+    font-size: 1.6rem;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .menu .menuGrid .menuCard .menuCardImage {
+    height: 220px;
+  }
+
+  .menu .chefRecommendations .recommendationCard .recommendationContent {
+    padding: 24px;
+  }
+
+  .menu
+    .chefRecommendations
+    .recommendationCard
+    .recommendationContent
+    .recommendation-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .menu
+    .chefRecommendations
+    .recommendationCard
+    .recommendationContent
+    .recommendation-header
+    h4 {
+    margin-right: 0;
+    font-size: 1.25rem;
+  }
+
+  .menu
+    .chefRecommendations
+    .recommendationCard
+    .recommendationContent
+    .recommendation-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .menu .menuGrid .menuCard .menuCardImage {
+    height: 200px;
+  }
+
+  .menu .menuGrid .menuCard .menuCardImage .priceOverlay {
+    font-size: 1rem;
+    padding: 6px 12px;
+  }
+}
